@@ -1,0 +1,62 @@
+You are generating a complete static portfolio website. Follow every rule below.
+
+GOAL
+- Recreate the same kind of professional single-page portfolio as https://portfolio-taha-phi.vercel.app/ (structure, polish, spacing, modern dark UI). Do not copy text verbatim from the live site; write original copy in the same style.
+- Person: Taha Raza. Title: AI Automation Specialist & Web Developer.
+
+TECH (STRICT)
+- Static files ONLY: exactly these three files, no other filenames:
+  - index.html
+  - styles.css
+  - app.js
+- No React, no Vue, no build tools, no npm, no Tailwind CDN, no Bootstrap. Vanilla HTML/CSS/JS only.
+- You MAY use Google Fonts via link (max 2 font families: one for headings, one for body).
+- Link styles.css and app.js from index.html correctly with relative paths.
+
+VISUAL
+- Dark premium base: background ~ #0b0b0b to #0f0f10, subtle radial or linear gradient allowed at low opacity.
+- ONE accent only (choose refined green OR cyan). Use it for: primary button, link hover, small highlights, focus rings. Do NOT fill large sections with solid accent color.
+- Borders/dividers: 1px rgba(255,255,255,0.08) style. Cards: subtle background #121214 with border.
+- Typography: hero headline uses clamp(); body max-width ~ 65ch where paragraphs appear; line-height comfortable.
+- Generous padding; mobile-first responsive layout; no horizontal scroll.
+
+SECTIONS (IN THIS ORDER IN index.html)
+1) Sticky header: logo text "TR" or "Taha Raza", nav links that smooth-scroll to #about #skills #projects #contact. Optional subtle backdrop blur on header.
+2) Hero: name, role line, one-sentence value prop, two buttons (primary: scroll to projects, secondary: scroll to contact).
+3) About: 2 short paragraphs, human tone.
+4) Skills: grouped (e.g. Automation, Web, Cloud/Tools) as pill/chip tags or compact lists.
+5) Projects: 4 to 6 cards. Each card: title, 2 sentences, 3 to 5 tech tags, two links (Live + GitHub) can be href="#" placeholders but label them clearly.
+6) Contact: short CTA, mailto: placeholder like hello@example.com (user will replace), and 2 social placeholders (LinkedIn, GitHub) as # links with visible labels.
+7) Footer: small copyright line.
+
+INTERACTION (app.js)
+- Smooth scrolling for same-page nav links.
+- IntersectionObserver: fade/slide-in sections on scroll (subtle, 200 to 400ms).
+- Respect prefers-reduced-motion: disable nonessential motion if set.
+- Clear :focus-visible styles in CSS for keyboard users.
+
+QUALITY BAR
+- Semantic HTML (header, main, section, nav, footer).
+- No lorem ipsum. No "Welcome to my portfolio" cliché openers.
+- CSS should be organized with short comment blocks per section.
+- Ensure contrast is readable (WCAG-minded).
+
+OUTPUT FORMAT (MANDATORY — lm-coder will parse this)
+Output ONLY these three blocks in this exact pattern. No text before the first FILE: line.
+
+FILE: index.html
+```
+(paste complete file)
+```
+
+FILE: styles.css
+```
+(paste complete file)
+```
+
+FILE: app.js
+```
+(paste complete file)
+```
+
+Do not output README, do not output extra pages, do not split JS into multiple files.
